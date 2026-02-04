@@ -1,0 +1,3 @@
+- [x] Import Gift icon from lucide-react in Recharge.tsx
+- [ ] Modify recharge amount buttons to display red tag on upper right: +{Math.round(amount * 0.02)}$
+- [ ] Remove gift icon, keep INR approximation display
